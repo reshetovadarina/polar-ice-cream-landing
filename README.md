@@ -18,7 +18,8 @@ A modern, bright, and responsive landing page for a company producing premium ic
 * `index.html` — Semantic landing page structure without inline styles.
 * `README.md` — Project overview and documentation.
 * `css/` — Stylesheets, CSS variables, and responsive media queries.
-* `images/` — Product photos, icons, and decorative graphics.
+* `images/` — Product photos.
+*  `icons/` — Icons, and decorative graphics.
 
 ## 🔗 Live Demo
 You can view the live page here:  
